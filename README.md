@@ -1,16 +1,40 @@
-# React + Vite
+# Dynamic Color Clock
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple React application that displays the current date and time in a visually styled digital clock.
 
-Currently, two official plugins are available:
+The clock updates every second and uses the **date-fns** library to format the date and time.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+- React
+- Vite
+- npm
+- date-fns
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation
 
-## Expanding the ESLint configuration
+Clone the repository:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+git clone https://github.com/yourusername/color-clock.git
+
+Navigate into the project:
+
+cd color-clock
+
+Install dependencies:
+
+npm install
+
+Run the development server:
+
+npm run dev
+
+Open the application in your browser:
+
+http://localhost:5173
+
+## Features
+
+- Displays current date and time
+- Updates every second
+- Styled with CSS for a colorful appearance
