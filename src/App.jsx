@@ -1,13 +1,17 @@
+// Import React hooks
 import { useState, useEffect } from "react";
+
+// Import formatting function from date-fns
 import { format } from "date-fns";
+
 import "./App.css";
 
 function App() {
 
-  // state to hold the current time
+  // Store the current time in state
   const [currentTime, setCurrentTime] = useState(new Date());
 
-  // update clock every second
+  // Update the time every second
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentTime(new Date());
@@ -20,11 +24,10 @@ function App() {
     <div className="clock-container">
       <h1>Dynamic Color Clock</h1>
 
-      {/* display formatted date and time */}
+      {/* Render formatted date and time */}
       <p className="clock-time">
         {format(currentTime, "EEEE, MMMM do yyyy - hh:mm:ss a")}
       </p>
-
     </div>
   );
 }
